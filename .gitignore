@@ -1,0 +1,10 @@
+# private data: never upload these
+users.json
+settings.cfg
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
